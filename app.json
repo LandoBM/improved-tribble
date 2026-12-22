@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "LA Fitness Concept",
+    "slug": "la-fitness-redesign-concept",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.landonmurray.lafitnessconcept"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#111214"
+      },
+      "package": "com.landonmurray.lafitnessconcept"
+    }
+  }
+}

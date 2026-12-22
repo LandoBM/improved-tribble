@@ -1,4 +1,4 @@
-# LA Fitness app redesign (unofficial concept)
+# LA Fitness app redesign 
 
 Expo + React Native. Not affiliated with LA Fitness.
 

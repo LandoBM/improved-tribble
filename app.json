@@ -4,17 +4,38 @@
     "slug": "la-fitness-redesign-concept",
     "version": "0.1.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
-    "assetBundlePatterns": ["**/*"],
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.landonmurray.lafitnessconcept"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#111214"
+        "backgroundColor": "#0b0b0c"
       },
       "package": "com.landonmurray.lafitnessconcept"
-    }
+    },
+    "backgroundColor": "#0b0b0c",
+    "plugins": [
+      "expo-font",
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0b0b0c"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Lets you add your own photo of a club storefront.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }
